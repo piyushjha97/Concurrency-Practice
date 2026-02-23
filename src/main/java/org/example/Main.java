@@ -1,8 +1,6 @@
 package org.example;
 
-import org.example.java.LockPractice;
-import org.example.java.SemaphorePractice;
-import org.example.java.ThreadPractice;
+import org.example.java.*;
 
 import java.util.concurrent.ExecutionException;
 import java.util.logging.Logger;
@@ -25,8 +23,14 @@ public class Main {
 //        LockPractice lockPractice = new LockPractice();
 //        lockPractice.run();
 
-        SemaphorePractice semaphorePractice = new SemaphorePractice();
-        semaphorePractice.run();
+//        SemaphorePractice semaphorePractice = new SemaphorePractice();
+//        semaphorePractice.run();
+
+//        ReaderWriterLock readerWriterLock = new ReaderWriterLock();
+//        readerWriterLock.run();
+
+        ReaderWriterSemaphore readerWriterSemaphore = new ReaderWriterSemaphore();
+        readerWriterSemaphore.run();
 
     }
 }
